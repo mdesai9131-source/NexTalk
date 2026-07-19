@@ -1,0 +1,173 @@
+.chat {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #020617;
+    overflow: hidden;
+}
+
+.header {
+    height: 65px;
+    background: #111827;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    color: white;
+}
+
+.chat-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chat-user img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chat-user h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.chat-user span {
+    font-size: 12px;
+    color: #22c55e;
+}
+
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.msg {
+    max-width: 60%;
+    padding: 10px;
+    color: white;
+    font-size: 14px;
+    word-break: break-word;
+}
+
+
+.me {
+    align-self: flex-end;
+    background: #0284c7;
+    border-radius: 15px 15px 0 15px;
+}
+
+
+.other {
+    align-self: flex-start;
+    background: #334155;
+    border-radius: 15px 15px 15px 0;
+}
+
+
+.msg p {
+    margin: 0;
+}
+
+
+.msg-img {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 5px;
+}
+
+
+.time {
+    display: block;
+    font-size: 10px;
+    opacity: .7;
+    text-align: right;
+    margin-top: 5px;
+}
+
+
+.input {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: #111827;
+}
+
+
+.input input {
+    flex: 1;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    padding: 0 15px;
+    background: #1e293b;
+    color: white;
+}
+
+
+.input button,
+.file-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #38bdf8;
+    cursor: pointer;
+}
+
+
+.back-btn {
+    display: none;
+}
+
+
+@media(max-width:768px) {
+
+    .chat {
+        width: 100vw;
+        height: 100vh;
+    }
+
+
+    .back-btn {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 22px;
+        margin-right: 10px;
+    }
+
+
+    .msg {
+        max-width: 80%;
+    }
+
+
+    .header {
+        height: 60px;
+        padding: 0 10px;
+    }
+
+
+    .input {
+        height: 65px;
+    }
+
+
+}

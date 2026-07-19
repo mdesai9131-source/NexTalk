@@ -1,0 +1,55 @@
+.profile {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #020617;
+}
+
+.profile form {
+    width: 350px;
+    background: #111827;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+}
+
+.profile h2 {
+    text-align: center;
+}
+
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+    cursor: pointer;
+}
+
+.profile input,
+.profile textarea {
+    background: #1e293b;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+.profile textarea {
+    height: 100px;
+    resize: none;
+}
+
+.profile button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    cursor: pointer;
+    font-size: 16px;
+}
